@@ -91,7 +91,7 @@ The dataset contains anonymised credit card transaction information.
 
 Download the participant datasets using the link below.
 
-### [⬇️ Download Competition Dataset](INSERT_GOOGLE_DRIVE_PARTICIPANT_LINK_HERE)
+### https://drive.google.com/drive/folders/1yOSVfpZ5FgSS7R2dH631WAipBXkKeV8q?usp=sharing
 
 The participant package contains the following files:
 
@@ -258,33 +258,17 @@ Since the dataset is highly imbalanced, accuracy alone is not sufficient to dete
 
 Measures how many transactions predicted as fraudulent are actually fraudulent.
 
-\[
-Precision = \frac{TP}{TP+FP}
-\]
-
 ### 2. Recall
 
 Measures how many actual fraudulent transactions are correctly identified.
-
-\[
-Recall = \frac{TP}{TP+FN}
-\]
 
 ### 3. F1-score
 
 The harmonic mean of Precision and Recall.
 
-\[
-F1 = 2 \times \frac{Precision \times Recall}{Precision + Recall}
-\]
-
 ### 4. Accuracy
 
 Measures the proportion of correctly classified transactions.
-
-\[
-Accuracy = \frac{TP+TN}{TP+TN+FP+FN}
-\]
 
 ### Evaluation Priority
 
@@ -294,13 +278,6 @@ Accuracy = \frac{TP+TN}{TP+TN+FP+FN}
 | Recall | Secondary |
 | Precision | Secondary |
 | Accuracy | Additional |
-
-**Where:**
-
-- TP = True Positives
-- TN = True Negatives
-- FP = False Positives
-- FN = False Negatives
 
 The organisers will evaluate all valid submissions using the same hidden test labels and evaluation procedure.
 
@@ -323,7 +300,6 @@ To ensure fairness and maintain the integrity of the competition, all participan
 ### Restricted Activities
 
 - Accessing or attempting to obtain hidden test labels.
-- Using organiser-only files.
 - Training supervised classifiers using validation labels.
 - Using `record_id` as a predictive feature.
 - Sharing model predictions or results between competing teams.
@@ -386,8 +362,6 @@ Provide a brief explanation of:
 
 **[Submit Your Work Here](INSERT_SUBMISSION_FORM_LINK_HERE)**
 
-**Submission Deadline:** As announced by the organisers.
-
 Late submissions may not be considered.
 
 ---
@@ -437,61 +411,6 @@ The competition will be conducted over four hours.
 | **Total** | **4 Hours** |
 
 Participants must complete their work within the announced competition timeline.
-
----
-
-## ❓ Frequently Asked Questions (FAQ)
-
-**Q1. Can we use any machine learning algorithm?**
-
-Yes. You may use suitable anomaly detection algorithms, provided you follow the competition rules.
-
-**Q2. Can we use validation data for training?**
-
-Validation data may be used to evaluate your model and select an anomaly threshold. You must not train supervised classifiers using its labels.
-
-**Q3. Does the training dataset contain fraudulent transactions?**
-
-No. The training dataset contains only legitimate transactions and does not include the `Class` column.
-
-**Q4. Can we use `record_id` for model training?**
-
-No. It is only an identifier used to match predictions with test records.
-
-**Q5. Can we use Google Colab?**
-
-Yes. Google Colab, Jupyter Notebook and local Python environments are permitted.
-
-**Q6. What if our model predicts every transaction as legitimate?**
-
-Such a model may achieve high accuracy but will fail to identify fraudulent transactions. Your goal is to balance precision and recall to achieve a strong F1-score.
-
-**Q7. Can we submit multiple prediction files?**
-
-Unless otherwise announced by the organisers, submit one final prediction file per team.
-
-**Q8. What happens if our submission contains missing or invalid predictions?**
-
-Invalid file formats, missing records or non-binary predictions may result in rejection of the submission.
-
----
-
-## ✅ Final Submission Checklist
-
-Before submitting your work, make sure you have completed all the following:
-
-- [ ] Downloaded all participant datasets.
-- [ ] Explored and understood the data.
-- [ ] Completed data cleaning and preprocessing.
-- [ ] Developed an anomaly detection model.
-- [ ] Evaluated the model using validation data.
-- [ ] Selected a suitable anomaly threshold.
-- [ ] Generated predictions for the complete test dataset.
-- [ ] Created `submission.csv` in the required format.
-- [ ] Prepared the executable notebook or Python script.
-- [ ] Prepared the methodology report.
-- [ ] Verified all submission files.
-- [ ] Submitted before the deadline.
 
 ---
 
